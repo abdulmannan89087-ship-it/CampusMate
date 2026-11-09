@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Build files
+dist/
+build/
+
+# Uploaded photos
+backend/uploads/*
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
